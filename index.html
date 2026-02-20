@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio website</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./style.css" />
+    <link rel="stylesheet" href="./responsive.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="container">
+          <div class="navbar">
+            <img class="logo" src="./image/logo.png" alt="logo" />
+            <input type="checkbox" id="click" />
+            <label for="click" class="menu-btn">
+              <i class="fa-solid fa-bars"></i>
+            </label>
+            <ul>
+              <li><a href="#">Home</a></li>
+              <li><a href="#">About Me</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <hr />
+    <!-- ===========header-end=========== -->
+
+    <!-- ==========heru-start=========== -->
+    <main>
+      <section id="heru">
+        <div class="container">
+          <div class="heru-container">
+            <div class="heru-text">
+              <img
+                class="heru-text-img"
+                src="./image/heru-text-img.png"
+                alt="heru-text-img"
+              />
+              <h1>CREATIVE UI <span>DESIGNER</span></h1>
+              <button class="hire">Hire me</button>
+              <button>Download CV<i class="fa-solid fa-download"></i></button>
+            </div>
+
+            <div class="heru-image">
+              <img src="./image/heru-big-img.png" alt="heru-big-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ================heru-end================== -->
+
+      <!-- ================about-start=============== -->
+      <section id="about">
+        <div class="container">
+          <div class="about-container">
+            <img
+              class="about-shape1"
+              src="./image/about-shape1.png"
+              alt="about-shape1"
+            />
+            <div class="about-text">
+              <h2>About <span>me</span></h2>
+              <img
+                class="about-shape2"
+                src="./image/about-shape2.png"
+                alt="about-shape2"
+              />
+              <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc
+                vulputate libero et velit interdum, ac aliquet odio mattis.
+                Class aptent taciti sociosqu ad litora torquent per conubia
+                nostra, per inceptos himenaeos. Curabitur tempus urna at turpis
+                condimentum lobortis.... <button>Read more</button>
+              </p>
+              <img
+                class="about-shape3"
+                src="./image/about-shape3.png"
+                alt="about-shape3"
+              />
+            </div>
+            <div class="about-img">
+              <img src="./image/about-big-img.png" alt="about-big-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <hr />
+      <!-- ===============about-part-end==================== -->
+
+      <!-- ==============work-part-start================== -->
+      <section id="work">
+        <div class="container">
+          <div class="work-container">
+            <h2>My recent <span>works</span></h2>
+            <button>All</button>
+            <button>UI</button>
+            <button>UX</button>
+            <button>Web Design</button>
+            <div class="work-img-container">
+              <img src="./image/work-1-img.png" alt="work-1-img" />
+              <img src="./image/work-2-img.png" alt="work-2-img" />
+              <img src="./image/work-3-img.png" alt="work-3-img" />
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- =================work-part-end================== -->
+
+      <!-- ================project-start=================== -->
+      <section id="project">
+        <div class="container">
+          <div class="project-container">
+            <div class="project-text-part">
+              <h2>Got a project in <span>mind?</span></h2>
+              <img
+                class="project-shape-2"
+                src="./image/project-shape-2.png"
+                alt="project-shape-2"
+              />
+              <img class="project-man-img" src="./image/project-man-img.png" alt="project-man-img" />
+            </div>
+            <div class="project-input-part">
+              <img
+                class="project-shape-1"
+                src="./image/project-shape-1.png"
+                alt="project-shape-1"
+              />
+              <div class="email-container">
+                <div>
+                  <label for="">Your name</label><br />
+                  <input type="text" placeholder="Name" /><br />
+                </div>
+                <div>
+                  <label for="">Your email</label><br />
+                  <input type="text" placeholder="Email" />
+                </div>
+              </div>
+              <label for="">Your Message</label><br />
+              <textarea name="" id="" placeholder="Message"></textarea><br />
+              <button>
+                Send Message<i class="fa-regular fa-paper-plane"></i>
+              </button>
+            </div>
+            <img
+              class="project-shape-3"
+              src="./image/project-shape-3.png"
+              alt="project-shape-3"
+            />
+          </div>
+        </div>
+      </section>
+      <!-- ================project-end=================== -->
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-container">
+      <ul>
+        <li><i class="fa-solid fa-house-circle-check"></i>Home</li>
+        <li><i class="fa-solid fa-person"></i>About me</li>
+        <li><i class="fa-solid fa-phone"></i>Contact</li>
+      </ul>
+      <ol>
+        <li><a href=""><i class="fa-brands fa-facebook"></i></a></li>
+        <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+        <li><a href=""><i class="fa-brands fa-twitter"></i></a></li>
+        <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+      </ol>
+      <p>Terms of Service - Privacy Policy</p>
+      </div>
+      </div>
+    </footer>
+  </body>
+</html>

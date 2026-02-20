@@ -1,0 +1,787 @@
+@media(min-width:320px) and (max-width:575px){
+    header{
+        padding: 10px ;
+    }
+    header nav .navbar .logo{
+        width: 70px;
+    }
+    header nav .navbar .menu-btn{
+        display: block;
+    }
+
+    header nav .navbar ul{
+        position: absolute;
+        top: 60px;
+        left: -100%;
+        background-color: #222831;
+        width: 100%;
+        height: 560px;
+        display: block;
+        text-align: center;
+        transition: all 0.4s ease;
+        display: block !important;
+        padding-top: 20px;
+         z-index: 999;
+    }
+    header nav .navbar ul li{
+        margin-bottom: 20px;
+    }
+    header nav .navbar ul li a{
+       font-size: 14px;
+    }
+    #click:checked ~ ul{
+        left: 0;  
+    }
+    /* =========header-end================ */
+    /* ==========heru-start============== */
+    #heru .heru-container{
+        flex-direction: column;
+        padding-left:10px ;
+        padding-right: 10px;
+    }
+    #heru .heru-container .heru-text-img{
+        display: none;
+    }
+    #heru .heru-container .heru-text h1{
+        font-size: 40px;
+         margin-bottom: 8px;   
+         line-height: 50px;
+        
+    }
+    #heru .heru-container .heru-text{
+        text-align: center;
+    }
+    #heru .heru-container .heru-text button{
+        padding: 10px;
+        font-size: 12px;
+          margin-right: 4px;
+          border-radius: 10px; 
+    }
+    #heru .heru-container .heru-text button .fa-download{
+    margin-left: 0px;
+ }
+    #heru .heru-container .heru-image img{
+        width: 100%;
+    }
+    #heru{
+     padding-top: 13px;
+     padding-bottom: 0px;
+}
+/* ==========heru-end=================== */
+
+/* ===========about-start============== */
+#about{
+    padding-top: 0px;
+    padding-bottom: 0px;
+    margin-top: -30px;
+    padding-left:10px ;
+        padding-right: 10px;
+}
+#about .about-container .about-text h2{
+    font-size: 30px; 
+    margin-bottom: -20px;  
+}
+#about .about-container{
+    flex-direction: column;   
+}
+#about .about-container .about-text p{
+    font-size: 13px; 
+    width: auto;
+}
+#about .about-container .about-text p button{
+    font-size: 13px; 
+}
+#about .about-container .about-text{
+    text-align: center;
+}
+#about .about-container .about-shape2{
+  position: static;
+  margin-left: 200px;
+  width: 40px;
+  margin-top: -100px;
+}
+#about .about-container .about-shape1{
+  position: static;
+  width: 30px;
+  margin-left: 100px;
+}
+#about .about-container .about-shape3{
+    width: 50px;
+    margin-top:0;
+   margin-left:0;
+}
+#about .about-container .about-img img{
+    width: 100%;
+}
+/* ===========about-start============== */
+
+/* ============work-start============= */
+#work{
+    margin-top:0px;
+    padding-left:10px ;
+        padding-right: 10px;
+}
+#work .work-container h2{
+font-size: 30px;
+line-height: 40px;
+}
+#work .work-container{
+    text-align: center;
+      padding: 30px 0;
+}
+ #work .work-container .work-img-container{
+  flex-direction: column;
+  gap: 10px;
+ }
+ #work .work-container button{
+font-size: 12px;
+font-weight: 700;
+ padding: 5px 15px;
+ margin-top: 5px;
+ margin-bottom: 16px;
+ margin-right: 0px;
+ cursor: pointer;
+}
+/* ============work-end============= */
+
+/* ===========project-start============ */
+#project{
+    padding-top: 58px;
+    padding-bottom: 10px;
+    padding-left:10px ;
+        padding-right: 10px;
+}
+#project .project-container{
+  flex-direction: column;
+}
+#project .project-container .project-input-part .project-shape-1{
+    position: static;
+    max-width: 50px;
+    margin-left: 65px;
+}
+#project .project-container .project-text-part h2{
+  font-size: 30px;
+  text-align: center;
+  line-height: 50px;
+}
+#project .project-container .project-text-part .project-shape-2{
+  width: 50px;
+  margin-bottom: 100px;
+}
+#project .project-container .project-text-part .project-man-img{
+    width: 50%; 
+}
+label{
+    font-size: 14px;
+}
+#project .project-container .project-input-part .email-container input{
+    padding: 10px 24px;
+    font-size: 12px;
+     margin-top: 0px;
+     margin-bottom: 4px;
+     width: 100%;
+     border-radius: 10px;
+}
+#project .project-container .project-input-part .email-container{
+    gap: 5px;
+}
+#project .project-container .project-input-part textarea{
+    width: 100%;
+    font-size: 12px;
+    margin-top: 0;
+    margin-bottom: 10px;
+}
+#project .project-container .project-shape-3{
+    position: static;
+   width: 40px;
+   margin-left: 250px;
+ 
+}
+#project .project-container .project-input-part button{
+    padding: 5px 20px;
+    font-size: 14px;
+     border-radius: 24px;   
+}
+#project .project-container .project-input-part button .fa-paper-plane{
+    margin-left: 5px;
+}
+/* ==========project-end============ */
+
+/* =============footer-start============== */
+footer{
+    padding-top: 10px;
+    padding-bottom: 50px;
+}
+footer ul li{
+    font-size: 12px;
+}
+footer ol li a{
+    font-size: 20px;
+}
+.footer-container p{
+    position: static;
+    font-size: 14px;
+    text-align: center;
+
+}
+footer ol{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+}
+@media(min-width:576px) and (max-width:768px){
+    header{
+        padding: 10px 20px;
+    }
+    header nav .navbar ul{
+    gap: 20px;
+}
+header nav .navbar ul li a{
+    font-size: 16px;
+}
+header nav .navbar ul{
+    gap: 48px;
+}
+.logo{
+  width: 80px;
+}
+    /* =========header-end================ */
+    /* ==========heru-start============== */
+    #heru .heru-container{
+        margin-top: 0px;
+        padding: 0 0 0 10px;
+    }
+    #heru .heru-container .heru-text h1{
+        font-size: 40px;
+         margin-top: 38px;   
+         line-height: 50px;
+         margin-bottom: 10px;
+    }
+    #heru .heru-container .heru-text{
+        text-align: center; 
+    }
+    #heru .heru-container .heru-text button{
+        padding: 10px;
+        font-size: 14px;
+          margin-right: 6px;
+          border-radius: 10px; 
+    }
+    #heru .heru-container .heru-text button .fa-download{
+    margin-left: 5px;
+ }
+    #heru .heru-container .heru-image img{
+        width: 80%;
+        margin-left: 60px;  
+    }
+    #heru{
+     padding-top: 13px;
+     padding-bottom: 0px;
+}
+#heru .heru-container .heru-text .heru-text-img {
+	width: 35px;
+	left: 5px;
+    top: 65px;
+  
+}
+/* ==========heru-end=================== */
+
+/* ===========about-start============== */
+#about{
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin-top: -30px;
+    padding-left: 20px;
+}
+#about .about-container .about-text h2{
+    font-size: 30px;   
+}
+#about .about-container .about-text p{
+    font-size: 12px; 
+       width: 260px;  
+}
+#about .about-container .about-text p button{
+    font-size: 14px; 
+}
+#about .about-container .about-shape2{ 
+  width: 30px;
+    top: 0;
+    left: 160px;
+}
+#about .about-container .about-shape1{
+  width: 30px;
+      top: -50px;
+}
+#about .about-container .about-shape3{
+    width: 50px;
+    margin-top:20px;
+   margin-left:70px;
+}
+#about .about-container .about-img img{
+    width: 80%;
+    margin-left: 50px;
+}
+/* ===========about-start============== */
+
+/* ============work-start============= */
+#work{
+    margin-top:0px;
+    padding-top: 20px;
+    padding-left: 10px;
+     padding-right: 10px;
+}
+#work .work-container h2{
+font-size: 30px;
+line-height: 40px;
+}
+#work .work-container{
+    text-align: center;
+      padding: 0 0 20px 0;
+}
+ #work .work-container .work-img-container img{
+width: 30%;
+ }
+ #work .work-container button{
+font-size: 12px;
+font-weight: 700;
+ padding: 5px 15px;
+ margin-top: 10px;
+ margin-bottom: 20px;
+ margin-left: 10px;
+ cursor: pointer;
+
+}
+/* ============work-end============= */
+
+/* ===========project-start============ */
+#project{
+    padding-top: 50px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+#project .project-container .project-input-part .project-shape-1{ 
+    width: 60px;
+    right: 250px;
+   top: -50px;
+}
+#project .project-container .project-text-part h2{
+  font-size: 28px;
+  line-height: 35px;
+ 
+}
+#project .project-container .project-text-part .project-shape-2{
+  width: 50px;
+  position: absolute;
+bottom: -30px;
+left: -30px;
+
+}
+#project .project-container .project-text-part .project-man-img{
+    width: 90%;
+    margin-left: 50px; 
+  margin-bottom: 20px;
+}
+label{
+    font-size: 12px;
+    font-weight: 600;
+}
+#project .project-container .project-input-part .email-container input{
+    padding: 10px 14px;
+    font-size: 12px;
+     margin-top: 0px;
+     margin-bottom: 4px;
+     width: 100%;
+     border-radius: 10px;
+     font-weight: 500;
+}
+
+#project .project-container .project-input-part textarea{
+    width: 100%;
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 0;
+    height: 50%;
+    margin-bottom: 10px;
+    padding-left: 14px;
+}
+#project .project-container .project-shape-3{
+   width: 40px;
+   top: 300px;
+   right: 50px;
+
+ 
+}
+#project .project-container .project-input-part button{
+    padding: 5px 15px;
+    font-size: 12px;
+     border-radius: 24px;   
+}
+#project .project-container .project-input-part{
+    margin-left: 50px;
+}
+#project .project-container .project-input-part button .fa-paper-plane{
+    margin-left: 5px;
+}
+/* ==========project-end============ */
+
+/* =============footer-start============== */
+footer{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+footer ul li{
+    font-size: 12px;
+}
+footer ol li a{
+    font-size: 20px;
+}
+.footer-container p{
+    position: static;
+    font-size: 12px;
+    text-align: center;
+
+}
+footer ol{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+}
+@media(min-width:769px) and (max-width:991px){
+    header{
+        padding: 20px 32px;
+    }
+    header nav .navbar ul{
+    gap: 20px;
+}
+header nav .navbar ul{
+    gap: 48px;
+}
+
+    /* =========header-end================ */
+    /* ==========heru-start============== */
+    #heru .heru-container{
+        margin-top: 0px;
+        padding: 0 32px 0 32px;
+    }
+#heru .heru-container .heru-text .heru-text-img {
+	position: absolute;
+	top: 80px;
+	left: 0px;
+    width: 30px;
+}
+    #heru .heru-container .heru-text h1{
+        font-size: 60px;
+         margin-top: 38px;   
+         line-height: 70px;
+         margin-bottom: 10px;
+    }
+   
+    #heru .heru-container .heru-text button{
+        padding: 10px;
+        font-size: 14px;
+          margin-right: 6px;
+          border-radius: 10px; 
+    }
+    #heru .heru-container .heru-text button .fa-download{
+    margin-left: 5px;
+ }
+    #heru .heru-container .heru-image img{
+        width: 100%;
+    }
+    #heru{
+     padding-top: 13px;
+     padding-bottom: 0px;
+}
+/* ==========heru-end=================== */
+
+/* ===========about-start============== */
+#about{
+    padding-top: 50px;
+    padding-bottom: 20px;
+    margin-top: -30px;
+    padding-left: 20px;
+}
+#about .about-container .about-text h2{
+    font-size: 40px;   
+}
+#about .about-container .about-text p{
+    font-size: 14px; 
+    width: 450px;  
+}
+#about .about-container .about-text p button{
+    font-size: 16px; 
+}
+#about .about-container .about-shape2{ 
+  width: 50px;
+    left: 250px;
+}
+#about .about-container .about-shape1{
+  width: 50px;
+      top: -60px;
+}
+#about .about-container .about-shape3{
+    width: 90px;
+    margin-top:20px;
+   margin-left:90px;
+}
+#about .about-container .about-img img{
+    width: 80%;
+    margin-left: 50px;
+}
+/* ===========about-start============== */
+
+/* ============work-start============= */
+#work{
+    margin-top:0px;
+    padding-top: 50px;
+    padding-left: 20px;
+     padding-right: 30px;
+}
+#work .work-container h2{
+font-size: 40px;
+line-height: 40px;
+}
+#work .work-container{
+    text-align: center;
+      padding: 0 0 50px 0;
+}
+ #work .work-container .work-img-container img{
+width: 30%;
+ }
+ #work .work-container button{
+font-size: 16px;
+ padding: 5px 15px;
+ margin-top: 10px;
+ margin-bottom: 20px;
+ margin-left: 10px;
+}
+/* ============work-end============= */
+
+/* ===========project-start============ */
+#project{
+    padding-top: 100px;
+    padding-bottom: 10px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+
+#project .project-container .project-input-part .project-shape-1{ 
+    width: 80px;
+    right: 250px;
+   top: -70px;
+}
+#project .project-container .project-text-part h2{
+  font-size: 40px;
+  line-height: 50px;
+ 
+}
+#project .project-container .project-text-part .project-shape-2{
+  width: 70px;
+  position: absolute;
+bottom: -30px;
+left: -20px;
+}
+#project .project-container .project-text-part .project-man-img{
+    width: 50%;
+    margin-left: 50px; 
+  margin-bottom: 20px;
+}
+label{
+    font-size: 16px;
+    font-weight: 600;
+}
+#project .project-container .project-input-part .email-container input{
+    padding: 10px 14px;
+    font-size: 14px;
+     margin-top: 0px;
+     margin-bottom: 4px;
+     width: 100%;
+     border-radius: 10px;
+     font-weight: 500;
+}
+
+#project .project-container .project-input-part textarea{
+    width: 100%;
+    font-size: 14px;
+    font-weight: 500;
+    margin-top: 0;
+    height: 50%;
+    margin-bottom: 10px;
+    padding-left: 14px;
+}
+#project .project-container .project-shape-3{
+   width: 30px;
+   top: 290px;
+   right: 50px;
+
+ 
+}
+#project .project-container .project-input-part button{
+    padding: 5px 15px;
+    font-size: 16px;
+     border-radius: 24px;   
+}
+#project .project-container .project-input-part{
+    margin-left: 50px;
+}
+#project .project-container {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+#project .project-container .project-input-part button .fa-paper-plane{
+    margin-left: 5px;
+}
+/* ==========project-end============ */
+
+/* =============footer-start============== */
+footer{
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+footer ul li{
+    font-size: 12px;
+}
+footer ol li a{
+    font-size: 20px;
+}
+.footer-container p{
+    position: static;
+    font-size: 12px;
+    text-align: center;
+
+}
+footer ol{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+}
+@media(min-width:992px) and (max-width:1199px){
+    header{
+        padding: 30px 32px;
+    }
+    header nav .navbar ul{
+    gap: 48px;
+}
+    /* =========header-end================ */
+    /* ==========heru-start============== */
+    #heru .heru-container{
+        margin-top: 0px;
+        padding: 32px 32px 0 42px;
+    }
+#heru .heru-container .heru-text .heru-text-img {
+	top: 110px;
+	left: 0px;
+    width: 40px;
+}
+#heru .heru-container .heru-text h1{
+        font-size: 80px;
+         margin-top: 38px;   
+         line-height: 80px;
+         margin-bottom: 28px;
+    }
+    #heru .heru-container .heru-image img{
+        width: 100%;
+    }
+    #heru{
+     padding-top: 13px;
+     padding-bottom: 0px;
+}
+/* ==========heru-end=================== */
+
+/* ===========about-start============== */
+#about{
+    padding-top: 100px;
+    padding-bottom: 20px;
+    margin-top: -30px;
+    padding-left: 20px;
+}
+#about .about-container .about-text h2{
+    font-size: 60px;
+    margin-top: 20px;   
+}
+#about .about-container .about-shape2{ 
+  width: 70px;
+  top: 10px;
+   
+}
+#about .about-container .about-img img{
+    width: 90%;
+    margin-left: 50px;
+}
+/* ===========about-start============== */
+
+/* ============work-start============= */
+#work{
+    margin-top:0px;
+    padding-top: 50px;
+    padding-left: 20px;
+     padding-right: 30px;
+}
+#work .work-container h2{
+font-size: 60px;
+
+}
+#work .work-container{
+      padding: 50px 0 100px 0;
+}
+ #work .work-container .work-img-container img{
+width: 30%;
+ }
+/* ============work-end============= */
+
+/* ===========project-start============ */
+#project{
+    padding-top: 200px;
+    padding-bottom: 100px;
+    padding-left: 10px;
+    padding-right: 10px;
+
+}
+#project .project-container .project-input-part .project-shape-1{ 
+    width: 100px;
+    right: 350px;
+   top: -100px;
+}
+#project .project-container .project-text-part h2{
+  font-size: 50px;
+  line-height: 60px;
+}
+#project .project-container .project-text-part .project-shape-2{
+  width: 100px;
+  position: absolute;
+bottom: 20px;
+left: -10px;
+}
+#project .project-container .project-text-part .project-man-img{
+padding-left: 90px;
+margin-right: 20px;
+}
+#project .project-container .project-shape-3{
+   width: 60px;
+}
+#project .project-container .project-input-part button{
+   margin-top: 5px; 
+}
+#project .project-container {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+/* ==========project-end============ */
+
+/* =============footer-start============== */
+footer{
+    padding-top: 50px;
+    padding-bottom: 50px;
+}
+.footer-container p{
+ bottom: -50px;
+ right: -370px;
+}
+footer ol{
+   margin-top: 10px;
+   margin-bottom: 10px;
+}
+}
