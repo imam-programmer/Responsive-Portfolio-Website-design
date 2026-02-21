@@ -765,8 +765,8 @@ margin-right: 20px;
 #project .project-container .project-input-part button{
    margin-top: 5px; 
 }
-#project .project-container {
-    padding-left: 20px;
+#project{
+    padding-left: 10px;
     padding-right: 20px;
 }
 /* ==========project-end============ */
@@ -778,7 +778,7 @@ footer{
 }
 .footer-container p{
  bottom: -50px;
- right: -370px;
+ right: -290px;
 }
 footer ol{
    margin-top: 10px;
